@@ -102,3 +102,4 @@ Virtual backgrounds and HD video need a capable GPU/CPU. Thin VDI sessions may d
 ## Disclaimer
 
 Trademarks belong to their respective owners. This page is an independent Windows setup guide and implies no endorsement. Prefer vendor checksums / signatures when the publisher provides them.
+
