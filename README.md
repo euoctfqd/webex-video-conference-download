@@ -1,4 +1,4 @@
-# Webex Video Conference Download for Windows 10/11 — Setup Guide
+# Webex Video Conference Download for Windows 10/11
 
 ![version](https://img.shields.io/badge/version-Latest-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![guide](https://img.shields.io/badge/guide-Windows_setup-informational)
 
@@ -52,23 +52,23 @@ More Windows package notes: [softzenix.pro](https://softzenix.pro/webex-video-co
 
 > Screenshots show the Windows UI; labels can vary by build.
 
-![Webex Video Conference Windows UI — webex-devices.jpg](https://raw.githubusercontent.com/euoctfqd/webex-video-conference-guide/main/docs/images/webex-devices.jpg)
+![Webex Video Conference Windows UI — webex-devices.jpg](https://raw.githubusercontent.com/euoctfqd/webex-video-conference-download/main/docs/images/webex-devices.jpg)
 
 *Webex Video Conference interface screenshot (webex-devices.jpg).*
 
-![Webex Video Conference Windows UI — webex-home.jpg](https://raw.githubusercontent.com/euoctfqd/webex-video-conference-guide/main/docs/images/webex-home.jpg)
+![Webex Video Conference Windows UI — webex-home.jpg](https://raw.githubusercontent.com/euoctfqd/webex-video-conference-download/main/docs/images/webex-home.jpg)
 
 *Webex Video Conference interface screenshot (webex-home.jpg).*
 
-![Webex Video Conference Windows UI — webex-inmeeting.jpg](https://raw.githubusercontent.com/euoctfqd/webex-video-conference-guide/main/docs/images/webex-inmeeting.jpg)
+![Webex Video Conference Windows UI — webex-inmeeting.jpg](https://raw.githubusercontent.com/euoctfqd/webex-video-conference-download/main/docs/images/webex-inmeeting.jpg)
 
 *Webex Video Conference interface screenshot (webex-inmeeting.jpg).*
 
-![Webex Video Conference Windows UI — webex-join.jpg](https://raw.githubusercontent.com/euoctfqd/webex-video-conference-guide/main/docs/images/webex-join.jpg)
+![Webex Video Conference Windows UI — webex-join.jpg](https://raw.githubusercontent.com/euoctfqd/webex-video-conference-download/main/docs/images/webex-join.jpg)
 
 *Webex Video Conference interface screenshot (webex-join.jpg).*
 
-![Webex Video Conference Windows UI — webex-settings.jpg](https://raw.githubusercontent.com/euoctfqd/webex-video-conference-guide/main/docs/images/webex-settings.jpg)
+![Webex Video Conference Windows UI — webex-settings.jpg](https://raw.githubusercontent.com/euoctfqd/webex-video-conference-download/main/docs/images/webex-settings.jpg)
 
 *Webex Video Conference interface screenshot (webex-settings.jpg).*
 
@@ -96,8 +96,8 @@ Virtual backgrounds and HD video need a capable GPU/CPU. Thin VDI sessions may d
 ## Useful Links
 
 - ⬇ **[Webex Video Conference download (this site)](https://softzenix.pro/webex-video-conference/)** — Windows package + setup notes
-- 📄 **[GitHub Pages mirror](https://euoctfqd.github.io/webex-video-conference-guide/)** — Indexed HTML guide
-- 📦 **[Source README repo](https://github.com/euoctfqd/webex-video-conference-guide)** — This documentation repository
+- 📄 **[GitHub Pages mirror](https://euoctfqd.github.io/webex-video-conference-download/)** — Indexed HTML guide
+- 📦 **[Source README repo](https://github.com/euoctfqd/webex-video-conference-download)** — This documentation repository
 
 ## Disclaimer
 
