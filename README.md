@@ -9,7 +9,7 @@ Need a **Webex download** for Windows meetings? **Webex Video Conference** on th
 People searching **webex download**, **webex**, or **video conference download** usually want a trustworthy Windows installer plus mic/camera verification—not a browser-only detour that fails on locked-down PCs.
 
 <p align="center">
-  <a href="https://softzenix.pro/webex-video-conference/">
+  <a href="https://www.webex.com/downloads.html">
     <img src="https://img.shields.io/badge/DOWNLOAD-Webex_Video_Conference_Windows-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="webex download for Windows">
   </a>
 </p>
@@ -38,7 +38,7 @@ People searching **webex download**, **webex**, or **video conference download**
 3. Sign in or join with a meeting number / link.
 4. Run a preview to confirm speaker, microphone, and camera.
 
-More Windows package notes: [softzenix.pro](https://softzenix.pro/webex-video-conference/).
+More Windows package notes: [Webex download](https://www.webex.com/downloads.html).
 
 ## What it does
 
@@ -95,7 +95,7 @@ Virtual backgrounds and HD video need a capable GPU/CPU. Thin VDI sessions may d
 
 ## Useful Links
 
-- ⬇ **[Webex Video Conference download (this site)](https://softzenix.pro/webex-video-conference/)** — Windows package + setup notes
+- ⬇ **[Webex Video Conference download (official)](https://www.webex.com/downloads.html)** — Windows package + setup notes
 - 📄 **[GitHub Pages mirror](https://euoctfqd.github.io/webex-video-conference-download/)** — Indexed HTML guide
 - 📦 **[Source README repo](https://github.com/euoctfqd/webex-video-conference-download)** — This documentation repository
 
